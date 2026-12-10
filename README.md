@@ -6,7 +6,7 @@ I am a Research Assistant at the **Emerging Infections and Parasitology Laborato
 
 ---
 
-### 🔬 Research Focus & Ongoing Projects
+### Research Focus & Ongoing Projects
 
 - **Next-Generation Molecular Diagnostics:** Evaluating isothermal amplification (RPA / RT-RAA) and Oxford Nanopore sequencing for field-deployable detection of Dengue virus (DENV) and Post-Kala-azar Dermal Leishmaniasis (PKDL).
 - **Post-Elimination Serosurveillance:** Quantifying anti-*Wb*-SXP-1 IgG4 antibodies via urine ELISA and building GPS-based transmission risk maps for lymphatic filariasis in Bangladesh.
@@ -16,7 +16,7 @@ I am a Research Assistant at the **Emerging Infections and Parasitology Laborato
 
 ---
 
-### 💻 Technical & Computational Toolkit
+### Technical & Computational Toolkit
 
 | Domain | Tools, Methods & Frameworks |
 | :--- | :--- |
@@ -28,7 +28,7 @@ I am a Research Assistant at the **Emerging Infections and Parasitology Laborato
 
 ---
 
-### 📌 Featured Repositories
+### Featured Repositories
 
 - **[Serosurveillance_LF_Bangladesh](https://github.com/Hossai9Siam/Serosurveillance_LF_Bangladesh)** — Statistical evaluation, ROC curve modeling, and cutoff optimization for anti-*Wb*-SXP-1 IgG4 urine ELISA in post-validation lymphatic filariasis surveillance.
 - **[Dengue_RNA_seq_Reproduction](https://github.com/Hossai9Siam/Dengue_RNA_seq_Reproduction)** — Reproducible differential expression and transcriptomic analysis pipeline (NCBI GEO: `GSE279208` | BioProject: `PRJNA1171376`).
@@ -50,5 +50,5 @@ I am a Research Assistant at the **Emerging Infections and Parasitology Laborato
 ### 📫 Connect
 
 - **GitHub:** [@Hossai9Siam](https://github.com/Hossai9Siam)
-- **Email:** `your.email@example.com` *(replace with your preferred contact email)*
-- **LinkedIn / ORCID / Google Scholar:** *(add your profile links here)*
+- **Email:** `hossai9siam@gmail.com` 
+- **LinkedIn / ORCID / Google Scholar:** www.linkedin.com/in/md-siam-hossain-31b285187
